@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mondrian</title>
+    <style>
+body {
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Mondrian{
+    display: grid;
+    grid-template-columns: 100px 200px 100px;    
+    grid-template-rows: 100px 200px 100px;   
+    background: white; /* الخطوط السوداء بين المربعات */
+}
+
+
+.Mondrian div {
+    border: 5px solid black; /* خط أسود حول كل مربع */
+    box-sizing: border-box;
+}
+
+/* الألوان */
+.red {
+    background: red;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+}
+
+.blue {
+    background: blue;
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+.yellow {
+    background: yellow;
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+}
+
+.white1 {
+    background: white;
+    grid-column: 3 / 4;
+    grid-row: 1 / 3;
+}
+
+.white2 {
+    background: white;
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+}
+    </style>
+</head>
+<body>
+    <div class="Mondrian">
+        <div class="red"></div>
+        <div class="blue"></div>
+        <div class="yellow"></div>
+        <div class="white1"></div>
+        <div class="white2"></div>
+    </div>
+</body>
+</html>
